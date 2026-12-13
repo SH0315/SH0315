@@ -44,7 +44,7 @@
   <tr>
     <td>2026.10</td>
     <td><b>틈픽</b> - 대기 없이 바로 챙겨갈 수 있는 퇴근길 픽업 서비스</td>
-    <td align="center">PM</td>
+    <td align="center">Planner</td>
     <td>2026 로컬히어로즈100<br/><b>한국연구재단 이사장상 (최우수상)</b> 🏆</td>
   </tr>
   <tr>
