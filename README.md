@@ -27,7 +27,7 @@
 <h2> 💼 Experience</h2>
 
 <p>
-☀️ <b>University Makeus Challenge (UMC) 11 PE Web 챌린저</b> | 2026.9 ~ 현재
+☀️ <b>University Makeus Challenge (UMC) 11기 PE Web 챌린저</b> | 2026.9 ~ 현재
 </p>
 
 <!-- 대외활동 -->
