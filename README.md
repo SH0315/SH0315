@@ -45,12 +45,12 @@
     <td>2026.10</td>
     <td><b>틈픽</b> - 대기 없이 바로 챙겨갈 수 있는 퇴근길 픽업 서비스</td>
     <td align="center">PM</td>
-    <td>[SCOUT] 2026 로컬히어로즈100 한국연구재단 이사장상 (최우수상) 🏆</td>
+    <td>2026 로컬히어로즈100<br/><b>한국연구재단 이사장상 (최우수상)</b> 🏆</td>
   </tr>
   <tr>
     <td>2026.05</td>
     <td><b>미리봄</b> - AI 기반 치매 조기 감지 및 케어 서비스</td>
     <td align="center">BE</td>
-    <td> 2026 SOMKATHON 최우수상 🏆</td>
+    <td>2026 SOMKATHON<br/><b>최우수상</b> 🏆</td>
   </tr>
 </table>
