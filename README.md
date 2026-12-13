@@ -10,14 +10,6 @@
 💻 <b>컴퓨터소프트웨어학과 전공동아리 EL 홍보차장 </b> | 2023.3 ~ 현재
 </p>
 
-<!-- 경험 -->
-<br/>
-<h2> 💼 Experience</h2>
-
-<p>
-☀️ <b>University Makeus Challenge (UMC) 11 PE Web 챌린저</b> | 2026.9 ~ 현재
-</p>
-
 <!-- 스택 -->
 <br/>
  
@@ -29,6 +21,14 @@
 | **🔧 Infrastructure** | <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"> <img src="https://img.shields.io/badge/c-00599C?style=for-the-badge&logo=c&logoColor=white"> <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white"> |
 | **📚 Currently Studying** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) |
 <br>
+
+<!-- 경험 -->
+<br/>
+<h2> 💼 Experience</h2>
+
+<p>
+☀️ <b>University Makeus Challenge (UMC) 11 PE Web 챌린저</b> | 2026.9 ~ 현재
+</p>
 
 <!-- 대외활동 -->
 <br/>
